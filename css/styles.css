@@ -1,6 +1,6 @@
 :root {
     --principal: #ffffff;
-    --secundario: #e6e6e8;
+    --secundario: #9999a2;
     --fondo-red-clear: #e3242b;
     --border: #34363c;
     --fondo: #1c1e23;
@@ -11,21 +11,24 @@
     box-sizing: border-box;
 }
 
+a {
+    color: var(--secundario);
+    text-decoration: none;
+}
+
 body {
     margin: 0;
     min-height: 100vh;
     background-color: var(--fondo);
     font-family: var(--font-main);
-    
     background-image:
-    /* brillo arriba a la izquierda */
-    radial-gradient(circle at 0% 0%, #7A1519, transparent 185px),
-    /* brillo abajo a la derecha, justo encima del footer */
-    radial-gradient(circle at 90% 100%, var(--fondo-red-clear), transparent 200px);
+    radial-gradient(circle at 0% 0%, #7A1519, transparent 250px),
+    radial-gradient(circle at 80% 100%, #7A1519, transparent 250px);
+    background-repeat: no-repeat;
 }
 
 header {
-    margin: 0px 8px;
+    margin: 0px 2rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -33,7 +36,7 @@ header {
 
 header figure{
     margin: auto;
-    width: 40%;
+    width: 45%;
 }
 
 header img{
@@ -42,11 +45,12 @@ header img{
 }
 
 nav {
+    margin: 0px;
 }
 
 nav ul {
     max-width: 80vw;
-    padding: 0px 0px 0.6rem 0px;
+    padding: 0px 0px 1.8rem 0px;
     margin: 0px;
     list-style: none;
     display: flex;
@@ -57,14 +61,50 @@ nav ul {
     gap: 0.7rem;
     color: var(--secundario);
     font-size: 1rem;
-    border-bottom: 0.01rem solid var(--border) ;
+    text-decoration-style: none;
+    border-bottom: 0.01rem solid var(--border);
 }
 
 .btn {
-    padding: 0.3rem 0.5rem;
+    padding: 0.4rem 1.2rem;
     color: var(--principal);
-    font-weight: 600;
+    font-weight: 550;
     background-color: var(--fondo-red-clear);
     border-radius: 25px;
-    box-shadow: 0 0 7px var(--fondo-red-clear);
+    box-shadow: 0 3px 10px var(--fondo-red-clear);
+}
+
+/*
+=================================================== 
+HERO SECTION
+===================================================
+*/
+.hero {
+    margin: 0.5rem 2.5rem;
+    position: relative;
+    background-image: url("fondo-rojo.png");
+}
+
+.hero-conteiner{
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+}
+
+h1 {
+    color: var(--principal);
+    font-size: 1.7rem;
+    margin-bottom: 0px;
+}
+
+p {
+    margin-top: 0.5rem;
+    color: var(--secundario);
+}
+
+.links-hero {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 2rem;
 }
