@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64"
+     fill="none" stroke="#ffffff" stroke-width="22"
+     stroke-linecap="round" stroke-linejoin="round">
+
+  <!-- Base -->
+  <rect x="12" y="452" width="318" height="48" />
+
+  <!-- Columna -->
+  <path d="M70 320 V452 M150 320 V452" />
+  <path d="M104 372 V400" />
+
+  <!-- Articulación inferior -->
+  <circle cx="112" cy="255" r="64" />
+  <circle cx="112" cy="255" r="24" />
+
+  <!-- Brazo superior -->
+  <path d="M150 195 L225 100 M180 262 L282 150" />
+  <path d="M185 160 L210 138" />
+
+  <!-- Articulación superior -->
+  <circle cx="282" cy="78" r="64" />
+  <circle cx="282" cy="78" r="24" />
+
+  <!-- Antebrazo -->
+  <path d="M330 120 L425 200" />
+
+  <!-- Pinza -->
+  <path d="M410 245 V215 A32 32 0 0 1 474 215 V245" />
+  <path d="M388 380 V290 H430 L440 300 V345 H452 V300 L462 290 H500 V380 L440 355 Z" />
+</svg>

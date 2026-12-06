@@ -1,4 +1,4 @@
-Paleta por elemento
+# Paleta por elemento
 
 Fondos
 

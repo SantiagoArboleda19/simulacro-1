@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64"
+     fill="none" stroke="#E8333A" stroke-width="22"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- Moneda -->
+  <circle cx="315" cy="155" r="125" />
+  <path d="M225 155 A90 90 0 1 0 400 95" />
+  <path d="M335 125 C335 95 295 95 295 125 C295 150 335 160 335 185 C335 215 295 215 295 185" />
+  <path d="M315 85 V100 M315 210 V225" />
+  <!-- Mano -->
+  <rect x="30" y="340" width="75" height="140" rx="10" />
+  <path d="M110 365 L155 340 H330 L445 310 Q490 300 485 330 Q480 345 465 350
+           L300 470 Q270 490 240 485 L110 460" />
+  <path d="M215 390 H320" />
+</svg>

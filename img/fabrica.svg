@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64"
+     fill="none" stroke="#E8333A" stroke-width="22"
+     stroke-linecap="round" stroke-linejoin="round">
+  <!-- Edificio con techo en dientes de sierra -->
+  <path d="M12 295 L95 250 V310 L175 250 V310 L260 250 V310 L350 250 V300 H495 V500 H12 Z" />
+  <!-- Chimenea -->
+  <path d="M385 300 L400 55 H455 L470 300" />
+  <!-- Humo -->
+  <path d="M290 30 C300 15 315 15 325 30 S350 42 365 30 S395 15 420 30" />
+  <!-- Ventanas -->
+  <rect x="55" y="395" width="45" height="62" />
+  <rect x="125" y="395" width="45" height="62" />
+  <rect x="195" y="395" width="45" height="62" />
+  <!-- Puerta -->
+  <rect x="280" y="380" width="70" height="120" />
+</svg>

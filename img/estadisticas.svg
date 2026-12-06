@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="64" height="64" fill="#ffffff">
+  <!-- Barras -->
+  <rect x="20"  y="323" width="74" height="177" rx="14" />
+  <rect x="140" y="263" width="74" height="237" rx="14" />
+  <rect x="260" y="349" width="74" height="151" rx="14" />
+  <rect x="380" y="230" width="74" height="270" rx="14" />
+
+  <!-- Línea en zigzag -->
+  <path d="M30 235 L158 110 L290 228 L430 92"
+        fill="none" stroke="#ffffff" stroke-width="70"
+        stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Punta de la flecha -->
+  <path d="M398 40 L503 12 L478 122 Z"
+        stroke="#ffffff" stroke-width="14" stroke-linejoin="round" />
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 130" width="240" height="260" fill="none">
+            <defs>
+                <filter id="brillo" x="-%" y="-50%" width="200%" height="200%">
+                    <feGaussianBlur stdDeviation="2" result="blur" />
+                    <feMerge>
+                        <feMergeNode in="blur" />
+                        <feMergeNode in="SourceGraphic" />
+                    </feMerge>
+                </filter>
+            </defs>
+
+            <!-- Línea diagonal tenue -->
+            <line x1="15" y1="100" x2="110" y2="58" stroke="#7a1f24" stroke-width="1" stroke-linecap="round"
+                opacity="0.7" />
+
+            <!-- Línea roja principal con brillo -->
+            <line x1="64" y1="18" x2="55" y2="82" stroke="#e3242b" stroke-width="1.5" stroke-linecap="round"
+                filter="url(#brillo)" />
+        </svg>
