@@ -13,8 +13,15 @@
 
 body {
     margin: 0;
+    min-height: 100vh;
     background-color: var(--fondo);
     font-family: var(--font-main);
+    
+    background-image:
+    /* brillo arriba a la izquierda */
+    radial-gradient(circle at 0% 0%, #7A1519, transparent 185px),
+    /* brillo abajo a la derecha, justo encima del footer */
+    radial-gradient(circle at 90% 100%, var(--fondo-red-clear), transparent 200px);
 }
 
 header {
@@ -22,12 +29,11 @@ header {
     display: flex;
     flex-direction: column;
     align-items: center;
-    border-bottom: 0.003rem solid var(--border) ;
 }
 
 header figure{
     margin: auto;
-    width: 50%;
+    width: 40%;
 }
 
 header img{
@@ -39,18 +45,26 @@ nav {
 }
 
 nav ul {
-    padding: 0;
+    max-width: 80vw;
+    padding: 0px 0px 0.6rem 0px;
+    margin: 0px;
     list-style: none;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 0.7rem;
     color: var(--secundario);
-    font-size: 0.7rem;
+    font-size: 1rem;
+    border-bottom: 0.01rem solid var(--border) ;
 }
 
 .btn {
     padding: 0.3rem 0.5rem;
+    color: var(--principal);
+    font-weight: 600;
     background-color: var(--fondo-red-clear);
     border-radius: 25px;
-    box-shadow: 0 0 6px var(--fondo-red-clear);
+    box-shadow: 0 0 7px var(--fondo-red-clear);
 }
